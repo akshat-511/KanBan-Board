@@ -85,7 +85,9 @@ body{
     gap: 10px;
     overflow-x: auto;
     flex-wrap: nowrap;
-    background-color: rgb(220, 220, 220);
+    /* background-color: rgb(220, 220, 220); */
+    border-radius: 8px;
+    padding: 5px 0px;
 }
 
 .board{
