@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main{
+   text-align: center;
+}
+
+.container{
+    position: relative;
+    padding: 0px 4rem;
+    margin-top: 5%;
+    width: 100%;
+    width: 100vw;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+.modal-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.modal-form h2 {
+    margin-top: 0;
+}
+
+.modal-form input,
+.modal-form button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+.create-btn {
+    background-color: #35dc4e;
+    color: rgb(50, 49, 49);
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+
+.AddBtn{
+    position: absolute;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.AddBtn:hover{
+    color: blue;
+    font-size: 35px;
+    transition: 0.2s;
+    
+
+}
+
+.allBoards{
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    background-color: rgb(220, 220, 220);
+}
+
+.board{
+    flex: 0 0 30%;
+    max-width: 30%;
+    height: 70vh;
+    border: 2px solid rgb(76, 76, 76);
+    border-radius: 8px;
+    position: relative;
+}
+
+.board-heading{
+    padding: 20px 0px;
+}
+
+.items{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+    height: 75%;
+    overflow: auto;
+    box-shadow: rgba(44, 43, 43, 0.614) 0px 3px 8px;
+}
+
+.item{
+    position: relative;
+    border: 2px solid rgb(15, 15, 15);
+    border-radius: 10px;
+    padding: 20px 0;
+    font-size: large;
+    font-weight: 500;
+    
+}
+
+.removeBtn{
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    font-size: 10px;
+    padding: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.removeBtn:hover{
+    color: rgb(229, 68, 68);
+    font-size: 15px;
+    transition-duration: 0.1s;
+}
+
+.task_date{
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    font-size: 10px;
+    color: rgb(98, 96, 96);
+}
+
+.item:hover{
+    color: rgb(92, 88, 88);
+}
+
+.btn{
+    position: absolute;
+    bottom: 5px;
+    left: 0%;
+    right: 0%;
+}
+
+button{
+    border: 2px solid white;
+    padding: 5px 3px;
+    border-radius: 5px;  
+}
+
+button:hover{
+    background-color: rgb(103, 192, 255);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.remove{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
